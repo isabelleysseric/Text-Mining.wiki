@@ -16,6 +16,7 @@ Text Mining Process:
 - Information retrieval
 - Categorization, Clustering or Summarization
 
-Applications:
+Projects:
+- Resume Screening
 - Sentiment Analysis
 - Documents Summarization
